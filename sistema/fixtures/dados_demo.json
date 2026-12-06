@@ -29,9 +29,9 @@
     "model": "sistema.pacote",
     "pk": 1,
     "fields": {
-        "nome": "CARAÕVA - REF⁄GIO BAIANO",
-        "destino": "CaraÌva - BA",
-        "descricao": "Hospedagem em pousada, transfer e passeio de barco pelo Rio CaraÌva.",
+        "nome": "CARA√çVA - REF√öGIO BAIANO",
+        "destino": "Cara√≠va - BA",
+        "descricao": "Hospedagem em pousada, transfer e passeio de barco pelo Rio Cara√≠va.",
         "valor": "2990.00",
         "duracao_dias": 5,
         "ativo": true
@@ -41,9 +41,9 @@
     "model": "sistema.pacote",
     "pk": 2,
     "fields": {
-        "nome": "NORONHA - PARAÕSO BRASILEIRO",
+        "nome": "NORONHA - PARA√çSO BRASILEIRO",
         "destino": "Fernando de Noronha - PE",
-        "descricao": "Hospedagem, transfer, Ilha Tour e passeio de barco pelo arquipÈlago.",
+        "descricao": "Hospedagem, transfer, Ilha Tour e passeio de barco pelo arquip√©lago.",
         "valor": "6490.00",
         "duracao_dias": 7,
         "ativo": true
