@@ -17,8 +17,8 @@ O sistema permite cadastrar, consultar, atualizar e excluir clientes, pacotes tu
 
 ## Tecnologias utilizadas
 
-- Python 3.14
-- Django
+- Python 3.14.3
+- Django 6.1.4
 - SQLite
 - Django ORM
 - Django Admin
@@ -166,3 +166,20 @@ Resultado obtido durante o desenvolvimento:
 ## Considerações finais
 
 Projeto desenvolvido individualmente para a segunda avaliação da disciplina de Estrutura de Dados, com foco em modelagem de dados, persistência, relacionamentos, operações CRUD e testes utilizando o framework Django.
+
+## Validação de reprodutibilidade
+
+O projeto foi validado em um ambiente independente, por meio de uma clonagem limpa do repositório GitHub.
+
+Durante a validação, foram verificados:
+
+- Criação de um novo ambiente virtual;
+- Instalação das dependências pelo requirements.txt;
+- Aplicação das migrations;
+- Importação dos seis registros demonstrativos;
+- Execução dos 17 testes automatizados, sem falhas;
+- Criação de um novo superusuário;
+- Acesso ao painel administrativo;
+- Integridade dos registros e seus relacionamentos.
+
+O arquivo de dados demonstrativos utiliza codificação UTF-8, preservando os caracteres especiais da língua portuguesa.
