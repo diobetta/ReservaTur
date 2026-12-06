@@ -1,0 +1,76 @@
+[
+{
+    "model": "sistema.cliente",
+    "pk": 1,
+    "fields": {
+        "nome": "Mariana",
+        "sobrenome": "Almeida",
+        "email": "mariana@email.com",
+        "telefone": "21900000009",
+        "cpf": "00000000001",
+        "criacao_data": "2026-12-06T16:57:45Z",
+        "ativo": true
+    }
+},
+{
+    "model": "sistema.cliente",
+    "pk": 2,
+    "fields": {
+        "nome": "Jose",
+        "sobrenome": "William",
+        "email": "josewilliam@email.com",
+        "telefone": "21900000002",
+        "cpf": "00000000002",
+        "criacao_data": "2026-12-06T16:58:16Z",
+        "ativo": true
+    }
+},
+{
+    "model": "sistema.pacote",
+    "pk": 1,
+    "fields": {
+        "nome": "CARAÍVA - REFÚGIO BAIANO",
+        "destino": "Caraíva - BA",
+        "descricao": "Hospedagem em pousada, transfer e passeio de barco pelo Rio Caraíva.",
+        "valor": "2990.00",
+        "duracao_dias": 5,
+        "ativo": true
+    }
+},
+{
+    "model": "sistema.pacote",
+    "pk": 2,
+    "fields": {
+        "nome": "NORONHA - PARAÍSO BRASILEIRO",
+        "destino": "Fernando de Noronha - PE",
+        "descricao": "Hospedagem, transfer, Ilha Tour e passeio de barco pelo arquipélago.",
+        "valor": "6490.00",
+        "duracao_dias": 7,
+        "ativo": true
+    }
+},
+{
+    "model": "sistema.reserva",
+    "pk": 1,
+    "fields": {
+        "cliente": 2,
+        "pacote": 2,
+        "data_reserva": "2027-01-07T15:00:00Z",
+        "quantidade_pessoas": 2,
+        "status": "C",
+        "observacao": "Viagem de casal"
+    }
+},
+{
+    "model": "sistema.reserva",
+    "pk": 2,
+    "fields": {
+        "cliente": 1,
+        "pacote": 1,
+        "data_reserva": "2027-03-22T17:03:30Z",
+        "quantidade_pessoas": 3,
+        "status": "C",
+        "observacao": "Viagem entre amigos"
+    }
+}
+]
